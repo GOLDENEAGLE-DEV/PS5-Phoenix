@@ -451,18 +451,19 @@
 <body>
   <script>
 (function () {
-   var PASS_HASH = 2138144283;
+  var PASS_HASH = 741957062;
   
-  if (localStorage.getItem("scorp_auth") === String(PASS_HASH)) return;
+if (localStorage.getItem("scorp_auth") === String(PASS_HASH)) return;
 
-  function hashCode(s) {
-    var h = 0;
-    for (var i = 0; i < s.length; i++) {
-      h = ((h << 5) - h) + s.charCodeAt(i);
-      h |= 0;
-    }
-    return h;
+function hashCode(s) {
+  var h = 0;
+  for (var i = 0; i < s.length; i++) {
+    h = ((h << 5) - h) + s.charCodeAt(i);
+    h |= 0;
   }
+  return h;
+}
+
 
   var style = document.createElement("style");
   style.textContent =
