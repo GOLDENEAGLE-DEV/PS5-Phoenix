@@ -60,6 +60,7 @@ const ASSETS_TO_CACHE = [
 
 /* payloads */ 
   './payloads/webkit-autoloader-installer_v0.9.0.elf',
+  './payloads/webkit-autoloader-installer_v0.8.4.elf',
   './payloads/nanodns.elf',
   './payloads/vi-patch.elf',
   './payloads/LeonidaLoader.elf',
